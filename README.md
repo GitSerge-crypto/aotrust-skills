@@ -4,7 +4,7 @@
 [![M8ven Score](https://m8ven.ai/badge/mcp/gitserge-crypto-aotrust-skills-g3hz21?v=0f2c915f775a2efe4292a97d389f921c)](https://m8ven.ai/mcp/gitserge-crypto-aotrust-skills-g3hz21)
 [![GitSerge-crypto/aotrust-skills MCP server](https://glama.ai/mcp/servers/GitSerge-crypto/aotrust-skills/badges/score.svg)](https://glama.ai/mcp/servers/GitSerge-crypto/aotrust-skills)
 [![nohumans verified](https://nohumans.directory/badge/10cec224-643.svg)](https://nohumans.directory/l/10cec224-643)
-[![Protected by AOTrust](https://img.shields.io/badge/AOTrust-Notarized-0ea5e9)](https://verify.aotrust.link/s/40aefae4)
+[![Live PDR example](https://img.shields.io/badge/AOTrust-Live_PDR_example-0ea5e9)](https://verify.aotrust.link/s/40aefae4)
 ![Mainnet Live](https://img.shields.io/badge/mainnet-LIVE-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![PDR v2.3/v2.4](https://img.shields.io/badge/PDR-v2.3%2Fv2.4-blue)

@@ -9,7 +9,7 @@
   },
   "homepage": "https://docs.aotrust.link",
   "license": "MIT",
-  "version": "2.5.4",
+  "version": "2.5.5",
   "packages": [
     {
       "registryType": "pypi",
@@ -32,7 +32,7 @@
     {
       "registryType": "npm",
       "identifier": "aotrust-mcp",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "transport": {
         "type": "stdio"
       },
